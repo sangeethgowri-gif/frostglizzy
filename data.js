@@ -8,13 +8,13 @@ window.SITE = {
    "local": true,
    "image": "img/2fd9025349.jpg",
    "backImage": "img/f13ada089a.jpg",
-   "text": "A fluffy young panda travels a Sri Lankan jungle to find his mother. Early demo.",
-   "download": "Free early demo, Missions 1 to 3 (version 0.4). About 460 MB. Tested by an automatic player only.",
+   "text": "A fluffy young panda travels a Sri Lankan jungle to find his mother. Six missions and the ending.",
+   "download": "Free demo, version 1.0: all six missions and the ending. About 490 MB. Tested by an automatic player only.",
    "play": "W A S D to move, mouse to look around.\nSpace to jump, flip and kick off walls.\nF or click to kick. E to skip talking.",
    "run": "1. Unzip the whole folder.\n2. Double-click PandaGame.exe and press Enter.\nThe game is new and not signed, so Windows may warn you. Only continue if you downloaded it from the official page.",
    "req": "Windows 10 or 11 (64-bit), a graphics chip with DirectX 12, 8 GB memory or more.\nMade and tested on a Ryzen 5 5600GT without a separate graphics card.",
    "remove": "Delete the folder you unzipped. The graphics choice is kept in %LOCALAPPDATA%\\PandaGame and can be deleted too.",
-   "link": "https://github.com/sangeethgowri-gif/pancha-demo/releases/tag/v0.4"
+   "link": "https://github.com/sangeethgowri-gif/pancha-demo/releases/tag/v1.0"
   },
   {
    "title": "Gangs of Sri Lanka",
