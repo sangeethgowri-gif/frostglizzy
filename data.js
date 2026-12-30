@@ -1,0 +1,99 @@
+window.SITE = {
+ "games": [
+  {
+   "title": "Pancha",
+   "type": "Free",
+   "platform": "PC",
+   "genre": "Adventure",
+   "local": true,
+   "image": "img/2fd9025349.jpg",
+   "backImage": "img/f13ada089a.jpg",
+   "text": "A fluffy young panda travels a Sri Lankan jungle to find his mother. Early demo.",
+   "download": "Free early demo, Missions 1 and 2. About 460 MB. Tested by an automatic player only.",
+   "play": "W A S D to move, mouse to look around.\nSpace to jump, flip and kick off walls.\nF or click to kick. E to skip talking.",
+   "run": "1. Unzip the whole folder.\n2. Double-click PandaGame.exe and press Enter.\nThe game is new and not signed, so Windows may warn you. Only continue if you downloaded it from the official page.",
+   "req": "Windows 10 or 11 (64-bit), a graphics chip with DirectX 12, 8 GB memory or more.\nMade and tested on a Ryzen 5 5600GT without a separate graphics card.",
+   "remove": "Delete the folder you unzipped. The graphics choice is kept in %LOCALAPPDATA%\\PandaGame and can be deleted too.",
+   "link": "https://github.com/sangeethgowri-gif/pancha-demo/releases/tag/v0.3"
+  },
+  {
+   "title": "Gangs of Sri Lanka",
+   "type": "Free",
+   "platform": "PC",
+   "genre": "Action",
+   "local": true,
+   "image": "img/f166459963.jpg",
+   "backImage": "img/0d527be89d.jpg",
+   "text": "A free open-world crime action game in a fictional Colombo, made in Sri Lanka by one creator with AI help. You play Kumara: 3 chapters, 40 story missions, 20 side jobs and 5 endings, with computer-made Sinhala and English voices. Early version, still being tested. People, gangs and events are not real.",
+   "download": "Free. Press Download for the zip file for Windows.",
+   "play": "W A S D to walk or drive, mouse to look.\nShift to run, Space to jump or brake.\nF or left click to punch, right click to aim.\nE to talk, use, get in or out.\nT phone, M map, N radio, H horn, B things to do, Esc pause.\nA game controller also works.",
+   "run": "1. Unpack the whole zip into a folder.\n2. Double-click \"Gangs of Sri Lanka.exe\".\nIf Windows shows \"Windows protected your PC\", it is because the game is new and not signed. Only continue if you downloaded it from the official page.\nIf it feels slow: Settings, Graphics, choose Fast.",
+   "req": "Windows 10 or 11 (64-bit). About 1.4 GB of space.\nTested on: AMD Ryzen 5 5600GT with built-in graphics, 16 GB memory, 1920x1080, about 60 FPS on Balanced.",
+   "wide": "img/07941167e7.jpg",
+   "link": "https://github.com/sangeethgowri-gif/gangs-of-sri-lanka",
+   "remove": "Delete the folder you unpacked. To remove saves and settings too, press Windows+R, type %LOCALAPPDATA% and delete the GSLGame folder."
+  }
+ ],
+ "links": {
+  "youtube": "https://www.youtube.com/@Frostglizzy",
+  "facebook": "",
+  "tiktok": "https://www.tiktok.com/@Frostglizzy",
+  "instagram": "https://www.instagram.com/Frostglizzy/"
+ },
+ "contact": {
+  "email": {
+   "value": "",
+   "show": false
+  },
+  "phone": {
+   "value": "",
+   "show": false
+  },
+  "address": {
+   "value": "",
+   "show": false
+  },
+  "bank": {
+   "value": "",
+   "show": false
+  }
+ },
+ "apps": [
+  {
+   "title": "Thalviron",
+   "text": "A voice and chat assistant for Windows with 37 agents. Speech recognition runs on your PC. You bring your own ChatGPT account or Gemini key.",
+   "image": "img/5bd8fbe134.jpg",
+   "link": "",
+   "guide": [
+    [
+     "What it is",
+     "A voice and chat assistant for Windows with 37 AI agents, version 0.4.0."
+    ],
+    [
+     "What your PC needs",
+     "Windows 10 or 11 (64-bit), 8 GB memory or more, internet, and your own ChatGPT account or Google Gemini key. The download is about 630 MB."
+    ],
+    [
+     "How to install",
+     "Run the setup file. If Windows says it protected your PC, the app is not signed yet: only continue if you downloaded it from the official Frostglizzy page. Then add your ChatGPT account or Gemini key in the app's settings."
+    ],
+    [
+     "How to use",
+     "Type or speak your request, and it is passed to the right agent."
+    ],
+    [
+     "Your privacy",
+     "What you ask is sent to the AI service you choose. Don't enter passwords or bank details. Keep your key private."
+    ],
+    [
+     "How to remove",
+     "Open Windows Settings, Apps, Installed apps, choose Thalviron, then Uninstall. Tick the option to delete app data if it appears."
+    ]
+   ]
+  }
+ ],
+ "backend": {
+  "url": "https://qarkgwlimsnpwinwdqgu.supabase.co",
+  "key": "sb_publishable_h6mvgt14fXTb2x-Fc-Htwg_IdQ8-JgD"
+ }
+};
