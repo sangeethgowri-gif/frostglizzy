@@ -61,9 +61,9 @@ window.SITE = {
  "apps": [
   {
    "title": "Thalviron",
-   "text": "A voice and chat assistant for Windows with 37 agents. Speech recognition runs on your PC. You bring your own ChatGPT account or Gemini key.",
+   "text": "A voice and chat assistant for Windows with 37 agents. Speech recognition runs on your PC. You bring your own ChatGPT account or Gemini key. Free download for Windows. Microphone and AI sign-in are not yet tested. Includes eSpeak NG (GPL-3.0); source link on the download page.",
    "image": "img/5bd8fbe134.jpg",
-   "link": "",
+   "link": "https://github.com/sangeethgowri-gif/thalviron-app/releases/tag/v0.4.0",
    "guide": [
     [
      "What it is",
