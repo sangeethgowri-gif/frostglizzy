@@ -9,12 +9,12 @@ window.SITE = {
    "image": "img/fbe091a2bb.jpg",
    "backImage": "img/269dbb088d.jpg",
    "text": "A boy named Senuka faces four giants and the Rainless King in old Sri Lanka. A short 3D story with masks, staff fights and thunder. Story by Frostglizzy.",
-   "download": "Free, version 1.1: the whole short game, five chapters and the ending. About 690 MB. Windows only for now. Tested mostly by an automatic player.",
+   "download": "Free, version 1.2: the whole short game, five chapters and the ending. About 700 MB, for Windows. Tested mostly by an automatic player.",
    "play": "W A S D to move, mouse to look, Shift to run.\nSpace to dodge. Get out of the glowing ring.\nLeft click to hit, E for a heavy hit, hold E to leap.\nRight click to block. F for mask power when the bar is full.\nEsc: difficulty, quality, camera shake. A gamepad also works.",
    "run": "1. Unzip the whole folder.\n2. Double-click RakshaLook.exe.\nThe game is new and not signed, so Windows may warn you. Only continue if you downloaded it from the official page.\nIf it feels slow: Esc, Quality, Low.\nSome attacks have bright flashes.",
    "req": "Windows 10 or 11 (64-bit), a graphics chip with DirectX 12, 16 GB memory. About 1 GB of space.\nMade and tested on a Ryzen 5 5600GT with built-in graphics: about 33 FPS on Medium at 1920x1080.",
    "remove": "Delete the folder you unzipped. Saves are kept in %LOCALAPPDATA%\\RakshaLook and can be deleted too.",
-   "link": "https://github.com/sangeethgowri-gif/raksha/releases/tag/v1.1",
+   "link": "https://github.com/sangeethgowri-gif/raksha/releases/tag/v1.2",
    "wide": "img/31681e9426.jpg"
   },
   {
