@@ -403,6 +403,7 @@ function openGame(g) {
   const ok = web(g.link), go = el(ok ? "a" : "span", ok ? "btn" : "btn ghost", ok ? (g.type === "Premium" ? "Buy game" : "Download") : "Coming soon");
   if (ok) { go.href = g.link; go.target = "_blank"; go.rel = "noopener"; }
   go.style.marginTop = "20px"; info.append(go);
+  if (web(g.phone)) { const ph = el("a", "btn ghost", "Phone test (Android)"); ph.href = g.phone; ph.target = "_blank"; ph.rel = "noopener"; ph.style.margin = "20px 0 0 10px"; info.append(ph); }
 
   // drag to turn the box, click to open it
   let ry = 24, rx = 0, x0, y0, moved = true;
@@ -566,7 +567,7 @@ function gamePage(g) {
   const ok = web(g.link), go = el(ok ? "a" : "span", ok ? "btn" : "btn ghost", ok ? (g.type === "Premium" ? "Buy game" : "Download") : "Coming soon");
   if (ok) { go.href = g.link; go.target = "_blank"; go.rel = "noopener"; }
   const boxBtn = el("button", "btn ghost", "Open 3D box"); boxBtn.onclick = () => openGame(g);
-  side.append(el("p", "", g.text || ""), pills, go, boxBtn, votes(g));
+  side.append(el("p", "", g.text || ""), pills, go, ...(web(g.phone) ? [Object.assign(el("a", "btn ghost", "Phone test (Android)"), {href: g.phone, target: "_blank", rel: "noopener"})] : []), boxBtn, votes(g));
   const info = el("div", "cards h");
   for (const [h, t] of [["What your PC needs", g.req], ["How to download", g.download], ["How to install and run", g.run], ["How to play", g.play], ["How to remove", g.remove]]) {
     const d = el("div"); d.append(el("h4", "", h), el("span", "", t || "To be announced.")); info.append(d);
