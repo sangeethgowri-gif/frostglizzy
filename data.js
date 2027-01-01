@@ -14,8 +14,8 @@ window.SITE = {
    "run": "1. Unzip the whole folder.\n2. Double-click RakshaLook.exe.\nThe game is new and not signed, so Windows may warn you. Only continue if you downloaded it from the official page.\nIf it feels slow: Esc, Quality, Low.\nSome attacks have bright flashes.",
    "req": "Windows 10 or 11 (64-bit), a graphics chip with DirectX 12, 16 GB memory. About 1 GB of space.\nMade and tested on a Ryzen 5 5600GT with built-in graphics: about 33 FPS on Medium at 1920x1080.",
    "remove": "Delete the folder you unzipped. Saves are kept in %LOCALAPPDATA%\\RakshaLook and can be deleted too.",
-   "link": "https://github.com/sangeethgowri-gif/raksha/releases/tag/v1.2",
-   "phone": "https://github.com/sangeethgowri-gif/raksha/releases/tag/android-full-test3",
+   "link": "https://github.com/sangeethgowri-gif/raksha/releases/download/v1.2/Raksha_v1.2_Windows.zip",
+   "phone": "https://github.com/sangeethgowri-gif/raksha/releases/download/android-full-test3/Raksha-phone-test3.apk",
    "wide": "img/31681e9426.jpg"
   },
   {
@@ -32,7 +32,7 @@ window.SITE = {
    "run": "1. Unzip the whole folder.\n2. Double-click PandaGame.exe and press Enter.\nThe game is new and not signed, so Windows may warn you. Only continue if you downloaded it from the official page.",
    "req": "Windows 10 or 11 (64-bit), a graphics chip with DirectX 12, 8 GB memory or more.\nMade and tested on a Ryzen 5 5600GT without a separate graphics card.",
    "remove": "Delete the folder you unzipped. The graphics choice is kept in %LOCALAPPDATA%\\PandaGame and can be deleted too.",
-   "link": "https://github.com/sangeethgowri-gif/pancha-demo/releases/tag/v1.1"
+   "link": "https://github.com/sangeethgowri-gif/pancha-demo/releases/download/v1.1/Pancha_Demo_v1.1.zip"
   },
   {
    "title": "Gangs of Sri Lanka",
@@ -48,7 +48,7 @@ window.SITE = {
    "run": "1. Unpack the whole zip into a folder.\n2. Double-click \"Gangs of Sri Lanka.exe\".\nIf Windows shows \"Windows protected your PC\", it is because the game is new and not signed. Only continue if you downloaded it from the official page.\nIf it feels slow: Settings, Graphics, choose Fast.",
    "req": "Windows 10 or 11 (64-bit). About 1.4 GB of space.\nTested on: AMD Ryzen 5 5600GT with built-in graphics, 16 GB memory, 1920x1080, about 60 FPS on Balanced.",
    "wide": "img/07941167e7.jpg",
-   "link": "https://github.com/sangeethgowri-gif/gangs-of-sri-lanka",
+   "link": "https://github.com/sangeethgowri-gif/gangs-of-sri-lanka/releases/download/v1.0.0/GangsOfSriLanka-v1.0.0-computer-voice-win64.zip",
    "remove": "Delete the folder you unpacked. To remove saves and settings too, press Windows+R, type %LOCALAPPDATA% and delete the GSLGame folder."
   }
  ],
