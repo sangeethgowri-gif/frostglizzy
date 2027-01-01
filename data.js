@@ -79,9 +79,9 @@ window.SITE = {
  "apps": [
   {
    "title": "Thalviron",
-   "text": "A voice and chat assistant for Windows with 37 agents. Speech recognition runs on your PC. You bring your own ChatGPT account or Gemini key. Free download for Windows. Microphone and AI sign-in are not yet tested. Includes eSpeak NG (GPL-3.0); source link on the download page.",
+   "text": "A voice and chat assistant for Windows with 37 agents. Speech recognition runs on your PC. You bring your own ChatGPT account or Gemini key. Free download for Windows. Microphone and AI sign-in are not yet tested. Includes eSpeak NG (GPL-3.0); source link in the guide.",
    "image": "img/5bd8fbe134.jpg",
-   "link": "https://github.com/sangeethgowri-gif/thalviron-app/releases/tag/v0.4.0",
+   "link": "https://github.com/sangeethgowri-gif/thalviron-app/releases/download/v0.4.0/Thalviron-0.4.0-setup.exe",
    "guide": [
     [
      "What it is",
@@ -106,6 +106,10 @@ window.SITE = {
     [
      "How to remove",
      "Open Windows Settings, Apps, Installed apps, choose Thalviron, then Uninstall. Tick the option to delete app data if it appears."
+    ],
+    [
+     "Licences",
+     "Includes eSpeak NG (GPL-3.0-or-later). Its source code: https://github.com/csukuangfj/espeak-ng/archive/ed530aa113046142eb5115cf2fc9157854d0ffe1.zip . The licence texts are installed with the app."
     ]
    ]
   }
